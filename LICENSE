@@ -1,0 +1,32 @@
+# Licensing and Attribution Notice
+
+## Repository License Status: Unresolved
+
+No open-source license is currently applied to the original text in this
+repository (`damanknows/bear-research-proposal`).
+
+In the absence of an explicit license declaration from the repository owner,
+standard copyright applies by default to original applicant-authored prose,
+analysis designs, and documentation contained here until the owner selects and
+applies a formal license (for example, Creative Commons Attribution 4.0
+International [`CC-BY-4.0`] for documentation and [`Apache-2.0`] for code,
+consistent with the OpenSSF WG-BEAR Charter).
+
+## Related & Upstream Material Attribution
+
+- **Applicant Pre-Mentorship Pilot (`damanknows/bear-risk-pilot`):**
+  Linked externally at https://github.com/damanknows/bear-risk-pilot
+  (`main` @ `add2cd15ccd259c22e2136ecd0d9c7f2f3b22dab`). That repository does
+  not currently include a `LICENSE` file; no datasets, API caches, or SBOM
+  archives from it are redistributed here.
+
+- **OpenSSF WG-BEAR (`ossf/wg-bear`):**
+  https://github.com/ossf/wg-bear
+  Upstream repository code is licensed under the Apache License, Version 2.0
+  (`Apache-2.0`; https://github.com/ossf/wg-bear/blob/main/LICENSE), and
+  working-group governance specifies `CC-BY-4.0` for documentation and
+  `CDLA-Permissive-1.0` for data contributions (`CHARTER.md`, Section 6b).
+  No upstream source code from `ossf/wg-bear` or contributor forks is copied
+  into this repository; upstream issues, open pull requests (`#40`, `#87`,
+  `charantejguniganti/wg-bear#3`), and external commits (`939293b`, `2f02151`,
+  `16357c2`) are cited and attributed exclusively to their respective authors.
